@@ -92,7 +92,7 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-<style>@font-face{font-family:Jua;src:url(Jua.ttf)}body{background:#2f3d1f!important}#canvas{position:absolute!important;left:50%!important;transform:translateX(-50%)}</style><script>(function(){var d=document.documentElement,last=0;Object.defineProperty(window,'innerHeight',{configurable:true,get:function(){var h=d.clientHeight,a=document.activeElement;if(a&&a.tagName==='INPUT'&&h<last)return last;return last=h}});Object.defineProperty(window,'innerWidth',{configurable:true,get:function(){return Math.min(d.clientWidth,Math.round(window.innerHeight*0.62))}})})()</script>
+<style>@font-face{font-family:Jua;src:url(Jua.ttf)}body{background:#2f3d1f!important}#canvas{position:absolute!important;left:50%!important;transform:translateX(-50%)}</style><script>(function(){var d=document.documentElement,last=0,lw=0;Object.defineProperty(window,'innerHeight',{configurable:true,get:function(){var h=d.clientHeight,a=document.activeElement;if(a&&a.tagName==='INPUT'&&h<last&&d.clientWidth===lw)return last;lw=d.clientWidth;return last=h}});Object.defineProperty(window,'innerWidth',{configurable:true,get:function(){return Math.min(d.clientWidth,Math.round(window.innerHeight*0.62))}})})()</script>
 	</head>
 	<body>
 		<canvas id="canvas">
@@ -111,7 +111,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":20374160,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":20376464,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
